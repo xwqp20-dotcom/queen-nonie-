@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>لكِ وحدكِ يا كوين نوني ❄️</title>
+<meta name="claude:search" content="صفحة هدية رومانسية فاخرة بطابع شتوي عربي: ثلج متساقط بعمق وشفق ونجوم. سؤال هل تجددي حبنا سنة أخرى مع زر نعم الذي يكبر كلما ضغطت لا. بعدها صندوقا هدية يُفتحان: أغنية بحبك لوائل كفوري تعمل داخل الصفحة، ورسالة حب تُكتب حرفاً حرفاً.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#070b24;--bg2:#1c1038;--bg3:#3d1747;--card:rgba(255,255,255,.085);--line:rgba(255,255,255,.2);--text:#fff3f6;--soft:#d6c6ec;--rose:#ff4d79;--rose2:#ff8fab;--gold:#ffd9a0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#070b24}}
+:root[data-theme="dark"]{--bg1:#070b24}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%}
+body{font-family:'Tajawal',Tahoma,sans-serif;color:var(--text);background:linear-gradient(165deg,var(--bg1),var(--bg2) 55%,var(--bg3));background-attachment:fixed;overflow-x:hidden}
+.aurora{position:fixed;inset:-20% -20% auto -20%;height:70%;z-index:0;pointer-events:none;filter:blur(60px);opacity:.55;background:radial-gradient(40% 60% at 25% 40%,rgba(80,200,255,.45),transparent 70%),radial-gradient(40% 60% at 70% 30%,rgba(255,80,160,.4),transparent 70%),radial-gradient(35% 50% at 50% 60%,rgba(140,90,255,.4),transparent 70%);animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(8%) scale(1.15)}}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#stars{z-index:0}#snow{z-index:1}#fx{z-index:60}
+main{position:relative;z-index:2;max-width:560px;margin:0 auto;padding:26px 18px 70px;text-align:center}
+.moon{width:74px;height:74px;margin:6px auto 4px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fffbe8,#ffe7a8 55%,#e8c27a);box-shadow:0 0 40px 10px rgba(255,233,176,.5),0 0 110px 30px rgba(255,233,176,.25);animation:glow 4s ease-in-out infinite alternate}
+@keyframes glow{to{box-shadow:0 0 55px 16px rgba(255,233,176,.65),0 0 140px 40px rgba(255,233,176,.3)}}
+h1{font-family:'Amiri',serif;font-size:31px;line-height:1.6;margin:14px 0 4px;background:linear-gradient(90deg,#ffe3b0,#ffb3c8,#ffe3b0);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200%;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
+.sub{color:var(--soft);margin:0 0 22px;font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:28px 18px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 14px 50px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.18)}
+.q{font-size:24px;font-weight:800;line-height:1.7;margin:0 0 6px}
+.hint{min-height:28px;color:var(--rose2);font-size:15.5px;margin:0 0 16px}
+.btns{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;min-height:96px}
+button{font-family:inherit;cursor:pointer;border:0;border-radius:999px;color:#fff;font-weight:800;transition:all .3s cubic-bezier(.2,.9,.3,1.3)}
+#yes{background:linear-gradient(135deg,#ff6b95,#ff1f5a);font-size:20px;padding:12px 36px;box-shadow:0 8px 30px rgba(255,77,121,.6);animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{50%{box-shadow:0 8px 44px rgba(255,77,121,.95)}}
+#no{background:rgba(255,255,255,.14);border:1px solid var(--line);font-size:17px;padding:10px 26px}
+#yes.full{position:fixed;inset:0;z-index:50;border-radius:0;width:100%;height:100%;font-size:46px;animation:none}
+#reveal{display:none}
+.boxes{display:grid;gap:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px 16px 20px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 14px 44px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.18);opacity:0;transform:translateY(30px);animation:rise .9s cubic-bezier(.2,.9,.3,1) forwards}
+.box:nth-child(2){animation-delay:.35s}
+@keyframes rise{to{opacity:1;transform:none}}
+.box h2{font-family:'Amiri',serif;font-size:25px;margin:6px 0 6px;color:var(--gold)}
+.box p{margin:0 0 14px;color:var(--soft);font-size:15px}
+.gift{position:relative;width:96px;height:96px;margin:0 auto 8px;cursor:pointer;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.gift .b{position:absolute;bottom:0;left:6px;right:6px;height:62px;border-radius:8px;background:linear-gradient(135deg,#ff6b95,#c2185b);box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.gift .b:after{content:"";position:absolute;left:50%;top:0;bottom:0;width:16px;margin-left:-8px;background:linear-gradient(#ffe3b0,#ffc97a)}
+.gift .l{position:absolute;bottom:56px;left:0;right:0;height:26px;border-radius:8px;background:linear-gradient(135deg,#ff82a6,#d81b60);transition:transform .8s cubic-bezier(.3,1.4,.5,1),opacity .8s;transform-origin:left bottom}
+.gift .l:after{content:"";position:absolute;left:50%;top:0;bottom:0;width:16px;margin-left:-8px;background:linear-gradient(#ffe3b0,#ffc97a)}
+.gift .l:before{content:"🎀";position:absolute;left:50%;top:-22px;margin-left:-14px;font-size:28px;z-index:2}
+.gift.open{animation:none}
+.gift.open .l{transform:translateY(-70px) rotate(-28deg);opacity:0}
+.hid{display:none}
+.show{display:block;animation:fade 1.1s ease}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.tap{font-size:13px;color:var(--rose2);margin:0}
+.player{margin-top:12px}
+.frame{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.play{display:inline-block;margin-top:12px;text-decoration:none;background:linear-gradient(135deg,#ff6b95,#c2185b);color:#fff;font-weight:800;font-size:15px;padding:10px 24px;border-radius:999px;box-shadow:0 6px 20px rgba(255,77,121,.45)}
+#letter{text-align:right;font-family:'Amiri',serif;font-size:21.5px;line-height:2.15;color:var(--text);margin-top:8px;white-space:pre-line;min-height:60px}
+.sign{margin-top:12px;text-align:center;color:var(--gold);font-weight:800;font-family:'Tajawal',sans-serif;opacity:0;transition:opacity 1.2s}
+.sign.on{opacity:1}
+.foot{margin-top:26px;color:var(--soft);font-size:13px;opacity:.8}
+</style>
+</head>
+<body>
+<div class="aurora"></div>
+<canvas id="stars"></canvas><canvas id="snow"></canvas><canvas id="fx"></canvas>
+<main>
+  <div class="moon"></div>
+  <h1>لكِ وحدكِ يا كوين نوني</h1>
+  <p class="sub">سؤال واحد صغير قبل الهدية… ❄️</p>
+
+  <section id="ask" class="card">
+    <p class="q">هل تجددي حبنا سنة أخرى؟ 💍</p>
+    <p class="hint" id="hint"></p>
+    <div class="btns">
+      <button id="yes">نعم 💖</button>
+      <button id="no">لا</button>
+    </div>
+  </section>
+
+  <section id="reveal">
+    <div class="card" style="margin-bottom:18px">
+      <p class="q" style="color:var(--gold);margin:0 0 4px">يا حظي فيكِ 🥹❤️</p>
+      <p class="sub" style="margin:0">هديتك جاهزة… اضغطي على الصندوقين 🎁</p>
+    </div>
+    <div class="boxes">
+      <div class="box">
+        <div class="gift" id="g1"><div class="l"></div><div class="b"></div></div>
+        <h2>الصندوق الأول 🎵</h2>
+        <p class="tap" id="t1">اضغطي على الهدية لفتحها</p>
+        <div id="song" class="hid">
+          <p>«بحبك» — وائل كفوري، إهداء لقلبك</p>
+          <div class="player"><div class="frame" id="frame"></div></div>
+          <a class="play" target="_blank" rel="noopener" href="https://youtu.be/DEFJ9PI4qgc">▶ لو ما اشتغلت، افتحيها من هنا</a>
+        </div>
+      </div>
+      <div class="box">
+        <div class="gift" id="g2"><div class="l"></div><div class="b"></div></div>
+        <h2>الصندوق الثاني 💌</h2>
+        <p class="tap" id="t2">اضغطي على الهدية لفتحها</p>
+        <div id="msg" class="hid">
+          <div id="letter"></div>
+          <div class="sign" id="sign">المرسل اشرف (اسدك) 🦁❤️</div>
+        </div>
+      </div>
+    </div>
+    <p class="foot">صُنع بكل الحب ❄️ من أسدك إلى ملكته</p>
+  </section>
+</main>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  var yes=$('yes'),no=$('no'),hint=$('hint'),n=0;
+  var msgs=['متأكدة؟ 🥺','فكري مرة ثانية يا قلبي 💔','لا تكسرين خاطر أسدك 🦁','شوفي زر نعم كيف يناديكِ 😍','حرام عليكِ 😭','آخر فرصة… 🥹','خلاص الزر الكبير شافك 😂'];
+  function buzz(p){try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}}
+  no.addEventListener('click',function(){
+    n++;buzz(30);
+    hint.textContent=msgs[Math.min(n-1,msgs.length-1)];
+    if(n>=9){yes.classList.add('full');no.style.display='none';return}
+    yes.style.fontSize=(20+n*7)+'px';
+    yes.style.padding=(12+n*6)+'px '+(36+n*14)+'px';
+    no.style.transform='scale('+Math.max(.45,1-n*.08)+')';
+    if(n>=6)no.style.opacity='.55';
+  });
+  yes.addEventListener('click',function(){
+    yes.classList.remove('full');
+    $('ask').style.display='none';
+    $('reveal').style.display='block';
+    window.scrollTo(0,0);buzz([60,40,60,40,120]);
+    burst(innerWidth/2,innerHeight*.35,90);
+  });
+
+  /* ---- gift 1: song ---- */
+  var songOn=false;
+  $('g1').addEventListener('click',function(){
+    if(songOn)return;songOn=true;
+    this.classList.add('open');$('t1').style.display='none';
+    var s=$('song');s.className='show';
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/DEFJ9PI4qgc?autoplay=1&playsinline=1&rel=0&modestbranding=1';
+    f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.setAttribute('allowfullscreen','');f.title='بحبك - وائل كفوري';
+    $('frame').appendChild(f);
+    var r=this.getBoundingClientRect();burst(r.left+r.width/2,r.top,50);buzz(80);
+  });
+
+  /* ---- gift 2: letter ---- */
+  var TXT="الحمدلله اولا على قبولك يا كوين نوني حبيت اهديكي هاذي الهديه البسيطه تقديرا عن حبي و امتناني لك لانك اكثر شخص مبسوط اني تعرفت عليه بحياتي انتي كوينتي و اميرتي وملاكتي واحلى وحده ب الدنيا و ان شاء الله بيجي اليوم الي تصيري حلالي وام ل اطفالي.\n\nمع بداية هذه السنة الجديدة، وعد من أسدك أضل دايماً سندك، أمانك، وأكثر شخص يحبك بالدنيا.\n\nواحبك احبك احبك";
+  var msgOn=false;
+  $('g2').addEventListener('click',function(){
+    if(msgOn)return;msgOn=true;
+    this.classList.add('open');$('t2').style.display='none';
+    $('msg').className='show';
+    var r=this.getBoundingClientRect();burst(r.left+r.width/2,r.top,50);buzz(80);
+    var el=$('letter'),i=0,done=false;
+    function fin(){done=true;el.textContent=TXT;$('sign').classList.add('on');burst(innerWidth/2,innerHeight*.5,70)}
+    el.addEventListener('click',function(){if(!done){i=TXT.length}});
+    (function tick(){
+      if(done)return;
+      i+=1;el.textContent=TXT.slice(0,i);
+      if(i>=TXT.length){fin();return}
+      var c=TXT.charAt(i-1);
+      setTimeout(tick,(c==='.'||c==='،')?260:(c==='\n'?200:34));
+    })();
+  });
+
+  /* ---- canvases ---- */
+  var sc=$('stars'),sx=sc.getContext('2d'),nc=$('snow'),nx=nc.getContext('2d'),fc=$('fx'),fx=fc.getContext('2d');
+  var W,H,stars=[],flakes=[],parts=[],wind=0,tw=0;
+  function size(){W=innerWidth;H=innerHeight;[sc,nc,fc].forEach(function(c){c.width=W;c.height=H})}
+  size();addEventListener('resize',size);
+  for(var i=0;i<110;i++)stars.push({x:Math.random(),y:Math.random()*.7,r:Math.random()*1.3+.3,p:Math.random()*6.28});
+  for(var j=0;j<130;j++){var z=Math.random();flakes.push({x:Math.random()*W,y:Math.random()*H,z:z,r:z*2.8+.7,s:z*1.1+.35,d:Math.random()*6.28})}
+  addEventListener('pointermove',function(e){wind=(e.clientX/W-.5)*1.6});
+  addEventListener('deviceorientation',function(e){if(e.gamma!=null)wind=Math.max(-1,Math.min(1,e.gamma/35))});
+  function burst(x,y,k){
+    var cols=['#ff4d79','#ff8fab','#ffd9a0','#ffffff','#ff1f5a','#c9a7ff'];
+    for(var i=0;i<k;i++){var a=Math.random()*6.28,v=Math.random()*7+2;
+      parts.push({x:x,y:y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-3,g:.14,life:1,r:Math.random()*5+3,c:cols[i%cols.length],h:Math.random()<.5})}
+  }
+  function heartPath(c,x,y,s){c.beginPath();c.moveTo(x,y+s*.3);c.bezierCurveTo(x,y-s*.3,x-s,y-s*.3,x-s,y+s*.3);c.bezierCurveTo(x-s,y+s*.9,x,y+s*1.1,x,y+s*1.5);c.bezierCurveTo(x,y+s*1.1,x+s,y+s*.9,x+s,y+s*.3);c.bezierCurveTo(x+s,y-s*.3,x,y-s*.3,x,y+s*.3);c.fill()}
+  (function loop(t){
+    tw=t*.002;
+    sx.clearRect(0,0,W,H);
+    stars.forEach(function(s){sx.globalAlpha=.35+.65*Math.abs(Math.sin(tw+s.p));sx.fillStyle='#fff';sx.beginPath();sx.arc(s.x*W,s.y*H,s.r,0,6.283);sx.fill()});
+    nx.clearRect(0,0,W,H);
+    flakes.forEach(function(p){
+      p.y+=p.s;p.d+=.012;p.x+=Math.sin(p.d)*.45*p.z+wind*p.z*1.4;
+      if(p.y>H+5){p.y=-6;p.x=Math.random()*W}
+      if(p.x>W+8)p.x=-8;if(p.x<-8)p.x=W+8;
+      nx.globalAlpha=.35+p.z*.6;nx.fillStyle='#fff';nx.beginPath();nx.arc(p.x,p.y,p.r,0,6.283);nx.fill();
+    });
+    fx.clearRect(0,0,W,H);
+    for(var i=parts.length-1;i>=0;i--){var q=parts[i];
+      q.x+=q.vx;q.y+=q.vy;q.vy+=q.g;q.vx*=.99;q.life-=.011;
+      if(q.life<=0){parts.splice(i,1);continue}
+      fx.globalAlpha=q.life;fx.fillStyle=q.c;
+      if(q.h)heartPath(fx,q.x,q.y,q.r);else{fx.beginPath();fx.arc(q.x,q.y,q.r*.6,0,6.283);fx.fill()}
+    }
+    requestAnimationFrame(loop);
+  })(0);
+})();
+</script>
+</body>
+</html>
